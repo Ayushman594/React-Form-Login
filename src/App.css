@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color:rgb(250, 230, 205) !important;
+}
+section{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height:100vh;
+}
+section h3{
+    font-size: 30px;
+}
+section a{
+    margin-top: 30px;
+    text-decoration: none;
+    font-size:20px;
+}
+.red{
+    color: red;
+}
+form{
+    font-family: 'Calibri';
+    border:1px solid black;
+    width:fit-content;
+    padding:34px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 12%;
+    border-radius: 25px;
+    background-color: white;
+}
+.Email-input{
+    margin-left: 25px;
+    margin-bottom: 20px;
+}
+input{
+    padding:10px;
+    border-radius: 22px;
+}
+form h3{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+form button{
+    margin-left: 40%;
+    margin-right: auto;
+    margin-top: 25px;
+    padding:8px;
+    border-radius: 5px;
+}
+ul{
+    list-style: none;
+    gap: 30px;
+    margin-left: 20px;
+    margin-top: 2px;
+}
+nav button{
+    margin-right: 20px;
+    padding:4px 8px;
+}
+nav,ul{
+    display:flex;
+}
+nav{
+    background-color: black;
+    color:white;
+    padding:20px;
+    justify-content: space-between;
+}
+.dashboard{
+    height:90vh;
+}
